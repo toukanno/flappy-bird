@@ -17,3 +17,11 @@
 
 ## 技術スタック
 HTML5 Canvas / Vanilla JavaScript
+
+## デモ
+
+https://toukanno.github.io/flappy-bird/
+
+## ライセンス
+
+[MIT License](LICENSE)
